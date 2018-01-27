@@ -1,1 +1,0 @@
-This is Accelatis web page
